@@ -56,8 +56,6 @@ env:
 
 jobs:
   create:
-    permissions:
-      contents: read
     name: Create Preview Environment
     if: github.event.pull_request.draft == false
     runs-on: ubuntu-latest

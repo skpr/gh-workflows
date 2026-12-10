@@ -46,9 +46,6 @@ env:
 
 jobs:
   deploy:
-    permissions:
-      contents: read
-      packages: read
     runs-on: ubuntu-latest
     environment:
       name: ${{ inputs.env }}
