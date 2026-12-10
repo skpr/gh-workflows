@@ -39,8 +39,6 @@ env:
 
 jobs:
   delete:
-    permissions:
-      contents: read
     name: Delete Preview Environment
     runs-on: ubuntu-latest
     container:
